@@ -51,61 +51,61 @@ curl --cacert whoami6.crt -w "HTTP-Status: %{http_code}" https://whoami6.aci.lan
 
 Example 0: HTTP
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami0.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami0.aci.lan:80    -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami0.aci.lan       -k							HTTP-Status: 404
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami0.aci.lan								HTTP-Status: 000
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami0.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami0.aci.lan:80    -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami0.aci.lan       -k	HTTP-Status: 404
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami0.aci.lan		HTTP-Status: 000
 ```
 
 Example 1: HTTP + Port-Änderung
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami1.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami1.aci.lan:80    -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami1.aci.lan:8880  -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami1.aci.lan       -k							HTTP-Status: 404
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami1.aci.lan								HTTP-Status: 000
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami1.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami1.aci.lan:80    -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami1.aci.lan:8880  -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami1.aci.lan       -k	HTTP-Status: 404
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami1.aci.lan		HTTP-Status: 000
 ```
 
 Example 2: HTTPS
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami2.aci.lan       -k							HTTP-Status: 404
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami2.aci.lan:80    -k							HTTP-Status: 404
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami2.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami2.aci.lan								HTTP-Status: 000
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami2.aci.lan       -k	HTTP-Status: 404
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami2.aci.lan:80    -k	HTTP-Status: 404
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami2.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami2.aci.lan		HTTP-Status: 000
 ```
 
 Example 3: HTTP + HTTPS + Port-Änderung
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami3.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami3.aci.lan:80    -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami3.aci.lan:8881  -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami3.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami3.aci.lan								HTTP-Status: 000
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami3.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami3.aci.lan:80    -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami3.aci.lan:8881  -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami3.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami3.aci.lan		HTTP-Status: 000
 ```
 
 Example 4: HTTP + HTTPS + Redirect
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami4.aci.lan       -k							HTTP-Status: 302
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami4.aci.lan:80    -k							HTTP-Status: 302
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami4.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami4.aci.lan								HTTP-Status: 000
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami4.aci.lan       -k	HTTP-Status: 302
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami4.aci.lan:80    -k	HTTP-Status: 302
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami4.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami4.aci.lan		HTTP-Status: 000
 ```
 
 Example 5: HTTP + HTTPS + Redirect + Port-Änderung - kein Zertifikat
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami5.aci.lan       -k							HTTP-Status: 302
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami5.aci.lan:80    -k							HTTP-Status: 302
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami5.aci.lan:8882  -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami5.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami5.aci.lan								HTTP-Status: 000
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami5.aci.lan       -k	HTTP-Status: 302
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami5.aci.lan:80    -k	HTTP-Status: 302
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami5.aci.lan:8882  -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami5.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami5.aci.lan		HTTP-Status: 000
 ```
 
 Example 6: HTTP + HTTPS + Redirect + Port-Änderung + mit Zertifikat
 ```BASH
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami6.aci.lan       -k							HTTP-Status: 302
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami6.aci.lan:80    -k							HTTP-Status: 302
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami6.aci.lan:8883  -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami6.aci.lan       -k							HTTP-Status: 200
-curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami6.aci.lan								HTTP-Status: 200
-curl.exe -s  --cacert ./certs/whoami6.crt -o NUL -w "HTTP-Status: %{http_code}"  https://whoami6.aci.lan				HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami6.aci.lan       -k	HTTP-Status: 302
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami6.aci.lan:80    -k	HTTP-Status: 302
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"   http://whoami6.aci.lan:8883  -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami6.aci.lan       -k	HTTP-Status: 200
+curl.exe -s -o NUL -w "HTTP-Status: %{http_code}"  https://whoami6.aci.lan		HTTP-Status: 200
+curl.exe -s  --cacert ./certs/whoami6.crt -o NUL -w "HTTP-Status: %{http_code}"  https://whoami6.aci.lan	HTTP-Status: 200
 ```
